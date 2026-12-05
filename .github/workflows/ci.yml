@@ -1,0 +1,21 @@
+name: Child growth statistical validation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python generate_data.py
+      - run: python build_demo.py
+      - run: git diff --exit-code -- data docs
+      - run: python -m unittest discover -s tests -v
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - run: Rscript -e 'install.packages("anthro", repos="https://cloud.r-project.org")'
+      - run: Rscript validation/compare_who.R
