@@ -1,0 +1,97 @@
+child_id,sex,age_days,height_cm,weight_kg,measure,oedema,HAZ,HAZ_flag,HAZ_class,WAZ,WAZ_flag,WAZ_class,WHZ,WHZ_flag,WHZ_class
+C001,1,760,85,11.42,h,n,-0.9459991,False,Not below -2 SD,-0.67812114,False,Not below -2 SD,-0.2672689,False,Within -2 to +2 SD
+C001,1,1080,90,12.84,h,n,-1.55930447,False,Not below -2 SD,-0.86810527,False,Not below -2 SD,-0.04493881,False,Within -2 to +2 SD
+C001,1,1440,95,13.66,h,n,-1.90405875,False,Not below -2 SD,-1.37062796,False,Not below -2 SD,-0.35991542,False,Within -2 to +2 SD
+C001,1,1800,105,16.49,h,n,-0.97593853,False,Not below -2 SD,-0.73616047,False,Not below -2 SD,-0.25201619,False,Within -2 to +2 SD
+C002,2,760,85,11.27,h,n,-0.47716028,False,Not below -2 SD,-0.28933815,False,Not below -2 SD,-0.12266942,False,Within -2 to +2 SD
+C002,2,1080,90,12.77,h,n,-1.2395321,False,Not below -2 SD,-0.5822946,False,Not below -2 SD,0.10920893,False,Within -2 to +2 SD
+C002,2,1440,100,15.27,h,n,-0.54232431,False,Not below -2 SD,-0.31490285,False,Not below -2 SD,0.03274516,False,Within -2 to +2 SD
+C002,2,1800,105,16.54,h,n,-0.83977379,False,Not below -2 SD,-0.60829527,False,Not below -2 SD,-0.15628972,False,Within -2 to +2 SD
+C003,1,760,90,13.63,h,n,0.65956624,False,Not below -2 SD,0.86217252,False,Not below -2 SD,0.69161234,False,Within -2 to +2 SD
+C003,1,1080,100,15.91,h,n,1.15569295,False,Not below -2 SD,0.90511485,False,Not below -2 SD,0.42676445,False,Within -2 to +2 SD
+C003,1,1440,105,18.06,h,n,0.49460433,False,Not below -2 SD,0.83304375,False,Not below -2 SD,0.80979047,False,Within -2 to +2 SD
+C003,1,1800,110,19.63,h,n,0.11029628,False,Not below -2 SD,0.56082244,False,Not below -2 SD,0.65724486,False,Within -2 to +2 SD
+C004,2,760,85,11.26,h,n,-0.47716028,False,Not below -2 SD,-0.29656691,False,Not below -2 SD,-0.13269157,False,Within -2 to +2 SD
+C004,2,1080,90,12.75,h,n,-1.2395321,False,Not below -2 SD,-0.59475375,False,Not below -2 SD,0.09167979,False,Within -2 to +2 SD
+C004,2,1440,100,15.54,h,n,-0.54232431,False,Not below -2 SD,-0.1866598,False,Not below -2 SD,0.22474072,False,Within -2 to +2 SD
+C004,2,1800,105,16.28,h,n,-0.83977379,False,Not below -2 SD,-0.71933722,False,Not below -2 SD,-0.32918312,False,Within -2 to +2 SD
+C005,1,760,80,9.94,h,n,-2.55156445,False,Stunting,-1.8901898,False,Not below -2 SD,-0.75807822,False,Within -2 to +2 SD
+C005,1,1080,85,11.38,h,n,-2.91680318,False,Stunting,-1.87774611,False,Not below -2 SD,-0.31064668,False,Within -2 to +2 SD
+C005,1,1440,95,13.8,h,n,-1.90405875,False,Not below -2 SD,-1.28894994,False,Not below -2 SD,-0.23234198,False,Within -2 to +2 SD
+C005,1,1800,100,14.44,h,n,-2.06217335,False,Stunting,-1.74665867,False,Not below -2 SD,-0.75685263,False,Within -2 to +2 SD
+C006,2,760,85,11.28,h,n,-0.47716028,False,Not below -2 SD,-0.28211771,False,Not below -2 SD,-0.11265957,False,Within -2 to +2 SD
+C006,2,1080,95,14.22,h,n,0.08153634,False,Not below -2 SD,0.25789202,False,Not below -2 SD,0.25933189,False,Within -2 to +2 SD
+C006,2,1440,100,15.86,h,n,-0.54232431,False,Not below -2 SD,-0.0384671,False,Not below -2 SD,0.44640121,False,Within -2 to +2 SD
+C006,2,1800,105,16.45,h,n,-0.83977379,False,Not below -2 SD,-0.64646446,False,Not below -2 SD,-0.21570944,False,Within -2 to +2 SD
+C007,1,760,90,10.32,h,n,0.65956624,False,Not below -2 SD,-1.56226327,False,Not below -2 SD,-2.87603276,False,Wasting
+C007,1,1080,100,12.42,h,n,1.15569295,False,Not below -2 SD,-1.14546773,False,Not below -2 SD,-2.67880468,False,Wasting
+C007,1,1440,105,13.9,h,n,0.49460433,False,Not below -2 SD,-1.23117001,False,Not below -2 SD,-2.34122985,False,Wasting
+C007,1,1800,110,14.65,h,n,0.11029628,False,Not below -2 SD,-1.63579084,False,Not below -2 SD,-2.77397711,False,Wasting
+C008,2,760,85,10.28,h,n,-0.47716028,False,Not below -2 SD,-1.04828685,False,Not below -2 SD,-1.17904157,False,Within -2 to +2 SD
+C008,2,1080,90,11.66,h,n,-1.2395321,False,Not below -2 SD,-1.31554306,False,Not below -2 SD,-0.92538489,False,Within -2 to +2 SD
+C008,2,1440,100,13.71,h,n,-0.54232431,False,Not below -2 SD,-1.12016921,False,Not below -2 SD,-1.17649522,False,Within -2 to +2 SD
+C008,2,1800,105,14.72,h,n,-0.83977379,False,Not below -2 SD,-1.43990152,False,Not below -2 SD,-1.4532537,False,Within -2 to +2 SD
+C009,1,760,85,11.82,h,n,-0.9459991,False,Not below -2 SD,-0.37797447,False,Not below -2 SD,0.15550736,False,Within -2 to +2 SD
+C009,1,1080,95,14.5,h,n,-0.20180576,False,Not below -2 SD,0.14066184,False,Not below -2 SD,0.38025059,False,Within -2 to +2 SD
+C009,1,1440,100,15.94,h,n,-0.70472721,False,Not below -2 SD,-0.1439941,False,Not below -2 SD,0.44936647,False,Within -2 to +2 SD
+C009,1,1800,110,18.74,h,n,0.11029628,False,Not below -2 SD,0.21883808,False,Not below -2 SD,0.13648168,False,Within -2 to +2 SD
+C010,2,760,80,9.79,h,n,-2.00280385,False,Stunting,-1.45994405,False,Not below -2 SD,-0.49992965,False,Within -2 to +2 SD
+C010,2,1080,85,11.07,h,n,-2.56060054,False,Stunting,-1.74389494,False,Not below -2 SD,-0.32548328,False,Within -2 to +2 SD
+C010,2,1440,90,12.62,h,n,-2.87872061,False,Stunting,-1.75928782,False,Not below -2 SD,-0.02319412,False,Within -2 to +2 SD
+C010,2,1800,100,15.31,h,n,-1.89800983,False,Not below -2 SD,-1.15574707,False,Not below -2 SD,0.06148412,False,Within -2 to +2 SD
+C011,1,760,90,13.82,h,n,0.65956624,False,Not below -2 SD,0.98249086,False,Not below -2 SD,0.86018526,False,Within -2 to +2 SD
+C011,1,1080,95,14.85,h,n,-0.20180576,False,Not below -2 SD,0.33759398,False,Not below -2 SD,0.6717523,False,Within -2 to +2 SD
+C011,1,1440,105,18.9,h,n,0.49460433,False,Not below -2 SD,1.18542407,False,Not below -2 SD,1.32796187,False,Within -2 to +2 SD
+C011,1,1800,110,20.43,h,n,0.11029628,False,Not below -2 SD,0.85336556,False,Not below -2 SD,1.09881331,False,Within -2 to +2 SD
+C012,2,760,90,12.77,h,n,1.04848328,False,Not below -2 SD,0.70938314,False,Not below -2 SD,0.10920893,False,Within -2 to +2 SD
+C012,2,1080,100,14.57,h,n,1.40260479,False,Not below -2 SD,0.44387535,False,Not below -2 SD,-0.48767786,False,Within -2 to +2 SD
+C012,2,1440,105,16.89,h,n,0.62587384,False,Not below -2 SD,0.41266559,False,Not below -2 SD,0.07060321,False,Within -2 to +2 SD
+C012,2,1800,110,18.1,h,n,0.21846225,False,Not below -2 SD,0.01176086,False,Not below -2 SD,-0.29302122,False,Within -2 to +2 SD
+C013,1,760,85,11.18,h,n,-0.9459991,False,Not below -2 SD,-0.86339406,False,Not below -2 SD,-0.53066992,False,Within -2 to +2 SD
+C013,1,1080,95,13.44,h,n,-0.20180576,False,Not below -2 SD,-0.48822363,False,Not below -2 SD,-0.56400147,False,Within -2 to +2 SD
+C013,1,1440,100,14.06,h,n,-0.70472721,False,Not below -2 SD,-1.13967584,False,Not below -2 SD,-1.08959556,False,Within -2 to +2 SD
+C013,1,1800,110,16.97,h,n,0.11029628,False,Not below -2 SD,-0.52035081,False,Not below -2 SD,-1.00601248,False,Within -2 to +2 SD
+C014,2,760,85,9.3,h,n,-0.47716028,False,Not below -2 SD,-1.8992394,False,Not below -2 SD,-2.37329179,False,Wasting
+C014,2,1080,95,11.39,h,n,0.08153634,False,Not below -2 SD,-1.5079332,False,Not below -2 SD,-2.29842368,False,Wasting
+C014,2,1440,105,13.09,h,n,0.62587384,False,Not below -2 SD,-1.4749996,False,Not below -2 SD,-2.81881147,False,Wasting
+C014,2,1800,110,14.81,h,n,0.21846225,False,Not below -2 SD,-1.39557052,False,Not below -2 SD,-2.52818995,False,Wasting
+C015,1,760,80,10.31,h,n,-2.55156445,False,Stunting,-1.57073425,False,Not below -2 SD,-0.31077248,False,Within -2 to +2 SD
+C015,1,1080,85,11.24,h,n,-2.91680318,False,Stunting,-1.9817457,False,Not below -2 SD,-0.46410755,False,Within -2 to +2 SD
+C015,1,1440,90,12.56,h,n,-3.10339029,False,Severe stunting,-2.04664208,False,Underweight,-0.320861,False,Within -2 to +2 SD
+C015,1,1800,100,14.83,h,n,-2.06217335,False,Stunting,-1.54220378,False,Not below -2 SD,-0.42744371,False,Within -2 to +2 SD
+C016,2,760,85,11.1,h,n,-0.47716028,False,Not below -2 SD,-0.41337213,False,Not below -2 SD,-0.29473936,False,Within -2 to +2 SD
+C016,2,1080,95,13.63,h,n,0.08153634,False,Not below -2 SD,-0.06970938,False,Not below -2 SD,-0.21243485,False,Within -2 to +2 SD
+C016,2,1440,100,14.83,h,n,-0.54232431,False,Not below -2 SD,-0.53051478,False,Not below -2 SD,-0.29041585,False,Within -2 to +2 SD
+C016,2,1800,105,16.63,h,n,-0.83977379,False,Not below -2 SD,-0.57040558,False,Not below -2 SD,-0.09731557,False,Within -2 to +2 SD
+C017,1,760,85,11.5,h,n,-0.9459991,False,Not below -2 SD,-0.61724385,False,Not below -2 SD,-0.18112652,False,Within -2 to +2 SD
+C017,1,1080,95,14.4,h,n,-0.20180576,False,Not below -2 SD,0.08346313,False,Not below -2 SD,0.29521201,False,Within -2 to +2 SD
+C017,1,1440,100,15.58,h,n,-0.70472721,False,Not below -2 SD,-0.32420307,False,Not below -2 SD,0.17427688,False,Within -2 to +2 SD
+C017,1,1800,110,18.55,h,n,0.11029628,False,Not below -2 SD,0.14341329,False,Not below -2 SD,0.02096327,False,Within -2 to +2 SD
+C018,2,760,85,11.46,h,n,-0.47716028,False,Not below -2 SD,-0.15355292,False,Not below -2 SD,0.06544475,False,Within -2 to +2 SD
+C018,2,1080,90,12.33,h,n,-1.2395321,False,Not below -2 SD,-0.86250737,False,Not below -2 SD,-0.2854534,False,Within -2 to +2 SD
+C018,2,1440,100,14.61,h,n,-0.54232431,False,Not below -2 SD,-0.64155068,False,Not below -2 SD,-0.45701418,False,Within -2 to +2 SD
+C018,2,1800,105,16.37,h,n,-0.83977379,False,Not below -2 SD,-0.68063018,False,Not below -2 SD,-0.26890575,False,Within -2 to +2 SD
+C019,1,760,90,13.08,h,n,0.65956624,False,Not below -2 SD,0.50400409,False,Not below -2 SD,0.18516902,False,Within -2 to +2 SD
+C019,1,1080,95,15.05,h,n,-0.20180576,False,Not below -2 SD,0.44791576,False,Not below -2 SD,0.8341869,False,Within -2 to +2 SD
+C019,1,1440,105,17.24,h,n,0.49460433,False,Not below -2 SD,0.47103535,False,Not below -2 SD,0.27152375,False,Within -2 to +2 SD
+C019,1,1800,110,19.31,h,n,0.11029628,False,Not below -2 SD,0.43994935,False,Not below -2 SD,0.47374622,False,Within -2 to +2 SD
+C020,2,760,80,11.3,h,n,-2.00280385,False,Stunting,-0.26770171,False,Not below -2 SD,1.08939095,False,Within -2 to +2 SD
+C020,2,1080,85,12.29,h,n,-2.56060054,False,Stunting,-0.88863451,False,Not below -2 SD,0.83928172,False,Within -2 to +2 SD
+C020,2,1440,90,13.79,h,n,-2.87872061,False,Stunting,-1.07594615,False,Not below -2 SD,0.95582398,False,Within -2 to +2 SD
+C020,2,1800,95,15.14,h,n,-2.95624587,False,Stunting,-1.23608533,False,Not below -2 SD,0.94335407,False,Within -2 to +2 SD
+C021,1,760,90,10.25,h,n,0.65956624,False,Not below -2 SD,-1.62173658,False,Not below -2 SD,-2.96777153,False,Wasting
+C021,1,1080,100,12.41,h,n,1.15569295,False,Not below -2 SD,-1.15219299,False,Not below -2 SD,-2.68935418,False,Wasting
+C021,1,1440,105,13.39,h,n,0.49460433,False,Not below -2 SD,-1.53080882,False,Not below -2 SD,-2.81529258,False,Wasting
+C021,1,1800,110,14.89,h,n,0.11029628,False,Not below -2 SD,-1.51129756,False,Not below -2 SD,-2.57402495,False,Wasting
+C022,2,760,85,10.93,h,n,-0.47716028,False,Not below -2 SD,-0.53989549,False,Not below -2 SD,-0.47049384,False,Within -2 to +2 SD
+C022,2,1080,95,13.59,h,n,0.08153634,False,Not below -2 SD,-0.09259516,False,Not below -2 SD,-0.24543946,False,Within -2 to +2 SD
+C022,2,1440,100,14.43,h,n,-0.54232431,False,Not below -2 SD,-0.73407203,False,Not below -2 SD,-0.59592459,False,Within -2 to +2 SD
+C022,2,1800,110,17.39,h,n,0.21846225,False,Not below -2 SD,-0.261118,False,Not below -2 SD,-0.7252665,False,Within -2 to +2 SD
+C023,1,760,90,12.14,h,n,0.65956624,False,Not below -2 SD,-0.14521492,False,Not below -2 SD,-0.75072058,False,Within -2 to +2 SD
+C023,1,1080,100,14.56,h,n,1.15569295,False,Not below -2 SD,0.17477943,False,Not below -2 SD,-0.65422675,False,Within -2 to +2 SD
+C023,1,1440,105,15.98,h,n,0.49460433,False,Not below -2 SD,-0.1242504,False,Not below -2 SD,-0.62677977,False,Within -2 to +2 SD
+C023,1,1800,110,18.04,h,n,0.11029628,False,Not below -2 SD,-0.06351012,False,Not below -2 SD,-0.29718845,False,Within -2 to +2 SD
+C024,2,760,85,11.58,h,n,-0.47716028,False,Not below -2 SD,-0.06928966,False,Not below -2 SD,0.1820454,False,Within -2 to +2 SD
+C024,2,1080,90,12.77,h,n,-1.2395321,False,Not below -2 SD,-0.5822946,False,Not below -2 SD,0.10920893,False,Within -2 to +2 SD
+C024,2,1440,100,16.51,h,n,-0.54232431,False,Not below -2 SD,0.25061135,False,Not below -2 SD,0.8781643,False,Within -2 to +2 SD
+C024,2,1800,105,17.59,h,n,-0.83977379,False,Not below -2 SD,-0.18274836,False,Not below -2 SD,0.50545796,False,Within -2 to +2 SD
